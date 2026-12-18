@@ -585,7 +585,7 @@ export default function DashboardHeader({ sidebarOpen, setSidebarOpen }) {
                   <FaWhatsapp />
                   WhatsApp
                 </button>
-                <a className="flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl border border-gray-300 dark:border-gray-600 text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors text-sm font-bold" href="https://apis.jmfinex.com/JMFINEX.pdf" target="_blank">
+                <a className="flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl border border-gray-300 dark:border-gray-600 text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors text-sm font-bold" href="https://jmfinex.online/JMFINEX.pdf" target="_blank">
                   <FaFilePdf />
                   PDF
                 </a>
