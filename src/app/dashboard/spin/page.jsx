@@ -16,7 +16,7 @@ import SpinWheelDemo from "@/components/SpinWheelDemo";
 
 export default function SpinPage() {
   return (
-    <main className="flex min-h-screen items-center justify-center bg-[#0b1326] p-4">
+    <main className="flex min-h-screen items-center justify-center ">
       <SpinWheelDemo />
     </main>
   );
