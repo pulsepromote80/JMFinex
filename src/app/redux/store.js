@@ -12,6 +12,7 @@ import ticketReducer from './slices/ticketSlice';
 import walletReducer from './slices/walletSlice';
 import UserticketReducer from './slices/UserticketSlice';
 import eventReducer from './slices/eventSlice';
+import spinReducer from './slices/spinApiSlice';
 
 export const store = configureStore({
   reducer: {
@@ -28,6 +29,7 @@ export const store = configureStore({
     wallet: walletReducer,
     userticket: UserticketReducer,
     event: eventReducer,
+    spin: spinReducer,
   },
   middleware: (getDefaultMiddleware) =>
     getDefaultMiddleware({

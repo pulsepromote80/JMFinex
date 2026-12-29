@@ -255,6 +255,20 @@ export default function DashboardHeader({
           </span>
           <span>AI Assistant Demo</span>
         </Link>
+        <Link 
+          href="/dashboard/spin" 
+          onClick={closeSidebar}
+          className={`flex items-center gap-2.5 px-4 py-2.5 rounded-lg text-sm font-medium transition-all duration-200 border-l-[3px] border-transparent ${
+            pathname === '/dashboard/spin' 
+              ? 'text-[#0057D9] dark:text-[#38BDF8] bg-[#EAF3FF] dark:bg-[#0B2347]/60 border-l-[#0057D9] dark:border-l-[#38BDF8]'
+              : 'text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-gray-100 hover:bg-gray-50 dark:hover:bg-gray-800/50'
+          }`}
+        >
+          <span className="w-4 text-center text-sm opacity-55 flex-shrink-0">
+            <FiCpu />
+          </span>
+          <span>Spin</span>
+        </Link>
       </div>
 
       {/* Account Section */}
